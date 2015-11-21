@@ -1,6 +1,1 @@
 Welcome to the theme of opencart wiki!
-
-* 1. uptown - demo link: http://demo.uptownstyle.co.nz
-* 1. meiyuan - demo link: http://demo.meiyuan.co.nz
-* 1. 2bacco - demo link: http://demo.2bacco.co.nz/
-* 1. trenzgroup - live link: http://trenzgroup.co.nz/
